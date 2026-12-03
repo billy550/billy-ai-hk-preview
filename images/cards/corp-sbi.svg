@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#141416"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
+  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">SPARKDEMY // METHODOLOGY</text>
+  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">星火 SBI Matrix™ 四步法</text>
+  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">Diagnose · Design · Train · Implement</text>
+  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
+  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  
+        <g fill="none">
+          <rect x="695" y="145" width="180" height="135" rx="12" fill="#ededee"/>
+          <rect x="895" y="145" width="180" height="135" rx="12" fill="#18181c" stroke="#5f5f66" stroke-width="1.8"/>
+          <rect x="695" y="300" width="180" height="135" rx="12" fill="#18181c" stroke="#5f5f66" stroke-width="1.8"/>
+          <rect x="895" y="300" width="180" height="135" rx="12" fill="#18181c" stroke="#ededee" stroke-width="1.8"/>
+          <text x="720" y="188" fill="#141416" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">01 DIAGNOSE</text>
+          <text x="920" y="188" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">02 DESIGN</text>
+          <text x="720" y="343" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">03 TRAIN</text>
+          <text x="920" y="343" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">04 IMPLEMENT</text>
+          <text x="720" y="222" fill="#4a4a50" font-family="Noto Sans TC, sans-serif" font-size="16">診斷重複痛點</text>
+          <text x="920" y="222" fill="#a1a1aa" font-family="Noto Sans TC, sans-serif" font-size="16">標準化 AI SOP</text>
+          <text x="720" y="377" fill="#a1a1aa" font-family="Noto Sans TC, sans-serif" font-size="16">人機分工與審批</text>
+          <text x="920" y="377" fill="#a1a1aa" font-family="Noto Sans TC, sans-serif" font-size="16">上線運行與留痕</text>
+        </g>
+</svg>

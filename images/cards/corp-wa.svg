@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#141416"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
+  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">SPARKDEMY // AaaS</text>
+  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">WhatsApp AI 同事</text>
+  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">接通 CRM · 電郵 · 會計與日常審批</text>
+  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
+  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  
+        <g fill="none">
+          <rect x="680" y="160" width="160" height="100" rx="14" fill="#18181c" stroke="#ededee" stroke-width="2"/>
+          <text x="760" y="216" text-anchor="middle" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700">WHATSAPP</text>
+          <path d="M840 210h65" stroke="#ededee" stroke-width="2" stroke-dasharray="5 5"/>
+          <rect x="905" y="140" width="175" height="295" rx="14" fill="#141416" stroke="#5f5f66" stroke-width="1.8"/>
+          <rect x="928" y="170" width="129" height="48" rx="8" fill="#1c1c1f" stroke="#2e2e33"/>
+          <rect x="928" y="238" width="129" height="48" rx="8" fill="#1c1c1f" stroke="#2e2e33"/>
+          <rect x="928" y="306" width="129" height="48" rx="8" fill="#1c1c1f" stroke="#2e2e33"/>
+          <rect x="928" y="370" width="129" height="40" rx="20" fill="#ededee"/>
+          <text x="992" y="199" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">CRM / EMAIL</text>
+          <text x="992" y="267" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">ACCOUNTING</text>
+          <text x="992" y="335" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">NOTION / M365</text>
+          <text x="992" y="395" text-anchor="middle" fill="#141416" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">APPROVED</text>
+        </g>
+</svg>

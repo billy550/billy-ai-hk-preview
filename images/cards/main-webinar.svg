@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#141416"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
+  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">MAIN QUEST // 01</text>
+  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">免費實戰直播</text>
+  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">12 月–1 月線上 Webinar &amp; LinkHub</text>
+  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
+  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  
+        <g fill="none">
+          <circle cx="900" cy="295" r="165" stroke="#2e2e33" stroke-width="1.5"/>
+          <circle cx="900" cy="295" r="115" stroke="#5f5f66" stroke-width="1.5"/>
+          <circle cx="900" cy="295" r="65" stroke="#ededee" stroke-width="2"/>
+          <circle cx="900" cy="295" r="16" fill="#ededee"/>
+          <rect x="775" y="135" width="250" height="36" rx="18" fill="#141416" stroke="#ededee" stroke-width="1.5"/>
+          <circle cx="803" cy="153" r="5" fill="#ededee"/>
+          <text x="912" y="158" text-anchor="middle" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="14">LIVE // DEC 2026 - JAN 2027</text>
+        </g>
+</svg>
