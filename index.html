@@ -15,9 +15,9 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap"
     />
-    <script type="module" crossorigin src="/billy-ai-hk-preview/assets/main-vxCl2C0t.js"></script>
-    <link rel="modulepreload" crossorigin href="/billy-ai-hk-preview/assets/dialogs-M0mqFmFM.js">
-    <link rel="stylesheet" crossorigin href="/billy-ai-hk-preview/assets/dialogs-Ci1fjQNY.css">
+    <script type="module" crossorigin src="/billy-ai-hk-preview/assets/main-S5cwHKNs.js"></script>
+    <link rel="modulepreload" crossorigin href="/billy-ai-hk-preview/assets/dialogs-hIzsZKG4.js">
+    <link rel="stylesheet" crossorigin href="/billy-ai-hk-preview/assets/dialogs-DjZRl3Uq.css">
   </head>
   <body class="aim">
     <div class="scrolly" id="scrolly">
@@ -73,7 +73,7 @@
           </div>
         </nav>
 
-        <section class="band" id="band" aria-label="Billy.AI.hk 2D 雙島實戰地圖">
+        <section class="band" id="band" aria-label="Billy.AI.hk 3D 雙島路徑導覽">
           <header class="stage-head">
             <div class="stage-brand">
               <span class="brand-pill">
@@ -84,16 +84,32 @@
                 <span class="brand-title">Billy.AI.hk</span>
                 <span class="brand-role">Billy Cheung 張傳湧｜AI 應用指揮官</span>
               </div>
-              <p class="brand-sub">研究如何高效運用 AI 去賺錢及達成商業目標 · 點擊地圖節點或下方卡片探索</p>
+              <p class="brand-sub">研究如何高效運用 AI 去賺錢及達成商業目標 · 點選路徑站點或拖曳旋轉 3D 實戰島嶼</p>
             </div>
             <div class="stage-right">
-              <div class="map-legend" id="map-legend" aria-label="地圖圖例"></div>
+              <div class="map-legend" id="map-legend" aria-label="路徑圖例"></div>
               <button type="button" class="isle-link" id="isle-switch"></button>
             </div>
           </header>
 
-          <div class="map-frame">
-            <div id="map2d" class="map2d"></div>
+          <div class="stage-3d" id="stage-3d">
+            <canvas id="gl"></canvas>
+            <div id="labels3d" class="labels3d"></div>
+            <button type="button" class="view-toggle" id="view-toggle" aria-pressed="false">聚焦導覽</button>
+            <div class="path-hud" id="path-hud">
+              <div class="ph-info">
+                <span class="ph-step" id="ph-step">01 / 04</span>
+                <div class="ph-text">
+                  <strong class="ph-title" id="ph-title">開局包</strong>
+                  <span class="ph-desc" id="ph-desc">AGENTS.md · 晨間簡報 · 會前 Brief 實戰指令包</span>
+                </div>
+              </div>
+              <div class="ph-actions">
+                <button type="button" class="ph-btn" id="ph-prev" aria-label="上一站">← 上一站</button>
+                <button type="button" class="ph-btn" id="ph-next" aria-label="下一站">下一站 →</button>
+                <button type="button" class="ph-cta" id="ph-cta">查看詳情</button>
+              </div>
+            </div>
           </div>
         </section>
 
