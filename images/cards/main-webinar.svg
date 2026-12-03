@@ -1,30 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    <linearGradient id="bg-mainwebinarsvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061A13"/>
+      <stop offset="100%" stop-color="#0D3526"/>
+    </linearGradient>
+    <pattern id="grid-mainwebinarsvg" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#134432" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    <radialGradient id="glow-mainwebinarsvg" cx="74%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#199E67" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F5B942" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#061A13" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="rule-mainwebinarsvg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BE3A8"/>
+      <stop offset="100%" stop-color="#F5B942"/>
+    </linearGradient>
   </defs>
-  <rect width="1200" height="630" fill="#141416"/>
-  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
-  <rect width="1200" height="630" fill="url(#glow)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
-  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">MAIN QUEST // 01</text>
-  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">免費實戰直播</text>
-  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">12 月–1 月線上 Webinar &amp; LinkHub</text>
-  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
-  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <rect width="1200" height="630" fill="url(#bg-mainwebinarsvg)"/>
+  <rect width="1200" height="630" fill="url(#grid-mainwebinarsvg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow-mainwebinarsvg)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2E7D5B" stroke-opacity="0.65" stroke-width="1.8"/>
+  <g>
+    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(91, 227, 168, 0.14)" stroke="#5BE3A8" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="104" cy="115" r="5" fill="#5BE3A8"/>
+    <text x="120" y="121" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">MAIN QUEST // 01</text>
+  </g>
+  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">免費實戰直播</text>
+  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">12 月–1 月線上 Webinar &amp; LinkHub</text>
+  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-mainwebinarsvg)"/>
+  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
-        <g fill="none">
-          <circle cx="900" cy="295" r="165" stroke="#2e2e33" stroke-width="1.5"/>
-          <circle cx="900" cy="295" r="115" stroke="#5f5f66" stroke-width="1.5"/>
-          <circle cx="900" cy="295" r="65" stroke="#ededee" stroke-width="2"/>
-          <circle cx="900" cy="295" r="16" fill="#ededee"/>
-          <rect x="775" y="135" width="250" height="36" rx="18" fill="#141416" stroke="#ededee" stroke-width="1.5"/>
-          <circle cx="803" cy="153" r="5" fill="#ededee"/>
-          <text x="912" y="158" text-anchor="middle" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="14">LIVE // DEC 2026 - JAN 2027</text>
-        </g>
+      <g>
+        <circle cx="890" cy="276" r="136" fill="none" stroke="#5BE3A8" stroke-opacity="0.22" stroke-width="2"/>
+        <circle cx="890" cy="276" r="96" fill="rgba(91, 227, 168, 0.08)" stroke="#5BE3A8" stroke-opacity="0.55" stroke-width="2.2"/>
+        <circle cx="890" cy="276" r="54" fill="#0E3B2A" stroke="#F5B942" stroke-width="2.4"/>
+        <polygon points="878,255 878,297 916,276" fill="#5BE3A8"/>
+        <circle cx="774" cy="184" r="10" fill="#F5B942"/>
+        <circle cx="1010" cy="356" r="9" fill="#38BDF8"/>
+        <rect x="708" y="458" width="364" height="50" rx="25" fill="#0A2319" stroke="#5BE3A8" stroke-opacity="0.75" stroke-width="1.8"/>
+        <circle cx="742" cy="483" r="6" fill="#FF5C5C"/>
+        <text x="902" y="489" text-anchor="middle" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">LIVE // DEC 2026 - JAN 2027</text>
+      </g>
 </svg>

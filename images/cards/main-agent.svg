@@ -1,33 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    <linearGradient id="bg-mainagentsvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061A13"/>
+      <stop offset="100%" stop-color="#0D3526"/>
+    </linearGradient>
+    <pattern id="grid-mainagentsvg" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#134432" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    <radialGradient id="glow-mainagentsvg" cx="74%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#199E67" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F5B942" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#061A13" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="rule-mainagentsvg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BE3A8"/>
+      <stop offset="100%" stop-color="#F5B942"/>
+    </linearGradient>
   </defs>
-  <rect width="1200" height="630" fill="#141416"/>
-  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
-  <rect width="1200" height="630" fill="url(#glow)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
-  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">MAIN QUEST // 02</text>
-  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">個人 AI Agent 入門</text>
-  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">不寫 Code · 交辦第一個日常閉環</text>
-  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
-  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <rect width="1200" height="630" fill="url(#bg-mainagentsvg)"/>
+  <rect width="1200" height="630" fill="url(#grid-mainagentsvg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow-mainagentsvg)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2E7D5B" stroke-opacity="0.65" stroke-width="1.8"/>
+  <g>
+    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(91, 227, 168, 0.14)" stroke="#5BE3A8" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="104" cy="115" r="5" fill="#5BE3A8"/>
+    <text x="120" y="121" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">MAIN QUEST // 02</text>
+  </g>
+  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">個人 AI Agent 入門</text>
+  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">不寫 Code · 交辦第一個日常閉環</text>
+  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-mainagentsvg)"/>
+  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
-        <g fill="none">
-          <path d="M700 380 C770 380, 770 290, 840 290 C910 290, 910 200, 980 200 L1080 200" stroke="#ededee" stroke-width="2.5"/>
-          <circle cx="700" cy="380" r="12" fill="#141416" stroke="#ededee" stroke-width="2.5"/>
-          <circle cx="840" cy="290" r="12" fill="#141416" stroke="#ededee" stroke-width="2.5"/>
-          <circle cx="980" cy="200" r="14" fill="#ededee"/>
-          <rect x="680" y="410" width="120" height="32" rx="6" fill="#18181c" stroke="#2e2e33"/>
-          <text x="740" y="431" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">01 SCOPE</text>
-          <rect x="810" y="320" width="120" height="32" rx="6" fill="#18181c" stroke="#2e2e33"/>
-          <text x="870" y="341" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">02 RUN</text>
-          <rect x="945" y="140" width="135" height="34" rx="6" fill="#18181c" stroke="#5f5f66"/>
-          <text x="1012" y="162" text-anchor="middle" fill="#ededee" font-family="JetBrains Mono, monospace" font-size="13">03 DELIVER</text>
-        </g>
+      <g>
+        <rect x="740" y="138" width="300" height="72" rx="14" fill="#0B291E" stroke="#5BE3A8" stroke-width="2.2"/>
+        <text x="890" y="180" text-anchor="middle" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="17" font-weight="800">01 SCOPE</text>
+        <path d="M890 210v44" stroke="#F5B942" stroke-width="2.5"/>
+        <rect x="740" y="254" width="300" height="72" rx="14" fill="#0E3426" stroke="#F5B942" stroke-width="2.2"/>
+        <text x="890" y="296" text-anchor="middle" fill="#FDE68A" font-family="JetBrains Mono, monospace" font-size="17" font-weight="800">02 RUN</text>
+        <path d="M890 326v44" stroke="#38BDF8" stroke-width="2.5"/>
+        <rect x="740" y="370" width="300" height="72" rx="14" fill="#0B262E" stroke="#38BDF8" stroke-width="2.2"/>
+        <text x="890" y="412" text-anchor="middle" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="17" font-weight="800">03 DELIVER</text>
+      </g>
 </svg>

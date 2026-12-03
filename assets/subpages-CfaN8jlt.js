@@ -1,4 +1,4 @@
-import{c as $,C as t,w as d,S as r,d as b,e as v,f as g,W as o,a as m,L}from"./dialogs-Bx_ijpfX.js";function u(i){const l=L.map((c,s)=>`
+import{c as $,C as t,w as d,S as r,d as b,e as v,f as g,W as o,b as m,L}from"./dialogs-cmMHjN5k.js";function u(i){const l=L.map((c,s)=>`
     <article class="panel-card" id="${c.id}">
       <div class="card-media">
         <img src="${d(`/images/cards/lm-0${s+1}.svg`)}" alt="${c.title}" />
@@ -182,7 +182,7 @@ import{c as $,C as t,w as d,S as r,d as b,e as v,f as g,W as o,a as m,L}from"./d
       </ul>
     </article>`).join(""),n=t.speakingPhotos.map(e=>`
     <div class="photo-tile">
-      <img src="${d(e.src)}" alt="${e.alt}" decoding="async" />
+      <img src="${d(e.src)}" alt="${e.alt}" decoding="sync" />
     </div>`).join(""),a=t.governance.map(e=>`<li>${e}</li>`).join("");i.innerHTML=`
     <header class="page-hero">
       <span class="page-eyebrow">SPARKDEMY // AI TRANSFORMATION & TRAINING</span>

@@ -15,9 +15,9 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap"
     />
-    <script type="module" crossorigin src="/billy-ai-hk-preview/assets/main-DOHNxiD7.js"></script>
-    <link rel="modulepreload" crossorigin href="/billy-ai-hk-preview/assets/dialogs-Bx_ijpfX.js">
-    <link rel="stylesheet" crossorigin href="/billy-ai-hk-preview/assets/dialogs-C4Mg9sHN.css">
+    <script type="module" crossorigin src="/billy-ai-hk-preview/assets/main-BLOHBwXT.js"></script>
+    <link rel="modulepreload" crossorigin href="/billy-ai-hk-preview/assets/dialogs-cmMHjN5k.js">
+    <link rel="stylesheet" crossorigin href="/billy-ai-hk-preview/assets/dialogs-BZxFoD1j.css">
   </head>
   <body class="aim">
     <div class="scrolly" id="scrolly">
@@ -45,83 +45,54 @@
           </section>
         </nav>
 
-        <section class="band" id="band" aria-label="Billy.AI.hk 雙島實戰地圖">
-          <div class="wm" aria-hidden="true"></div>
-          <canvas id="gl"></canvas>
-          <div id="labels"></div>
-
-          <nav class="hud" aria-label="頂部導覽">
-            <div class="hud-left">
-              <a class="hud-brand" href="./" aria-label="Billy.AI.hk 首頁">
-                <img src="/billy-ai-hk-preview/favicon.svg" alt="" width="36" height="36" />
-              </a>
-              <button type="button" class="hud-icon-btn" data-about aria-label="關於 Billy Cheung" title="關於 Billy">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="8" r="3.6"></circle>
-                  <path d="M4.8 19.6c1.2-3.4 4-5.2 7.2-5.2s6 1.8 7.2 5.2"></path>
-                </svg>
-                <span>關於我</span>
-              </button>
-              <a class="hud-icon-link" href="./resources/" aria-label="免費資源庫" title="免費資源庫">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M7 3.8h7.2L18 7.6V19a1.2 1.2 0 0 1-1.2 1.2H7A1.2 1.2 0 0 1 5.8 19V5A1.2 1.2 0 0 1 7 3.8z"></path>
-                  <path d="M14 3.9V8h4M8.8 12h6.4M8.8 15.6h6.4"></path>
-                </svg>
-                <span>資源庫</span>
-              </a>
-            </div>
-            <div class="hud-right">
-              <div class="hud-tabs" role="tablist" aria-label="切換島嶼">
-                <button type="button" class="tab on" data-isl="A" role="tab">AI 指揮官島</button>
-                <button type="button" class="tab" data-isl="B" role="tab">Sparkdemy 企業島</button>
-              </div>
-            </div>
-          </nav>
-
-          <div class="boot-box" aria-hidden="true">
-            <svg class="boot-isle" data-isl="A" viewBox="-20 -13 48 26">
-              <path class="boot-dim" d="M-16 0 C-15 -7, -6 -11, 4 -10 C15 -10, 23 -5, 23 1 C23 7, 13 11, 2 10 C-9 10, -17 6, -16 0 Z"></path>
-              <path class="boot-line" d="M-16 0 C-15 -7, -6 -11, 4 -10 C15 -10, 23 -5, 23 1 C23 7, 13 11, 2 10 C-9 10, -17 6, -16 0 Z"></path>
-            </svg>
-            <svg class="boot-isle" data-isl="B" viewBox="-20 -13 48 26">
-              <path class="boot-dim" d="M-15 1 C-14 -7, -4 -10, 5 -9 C14 -9, 22 -4, 21 2 C20 8, 11 11, 1 10 C-8 9, -16 6, -15 1 Z"></path>
-              <path class="boot-line" d="M-15 1 C-14 -7, -4 -10, 5 -9 C14 -9, 22 -4, 21 2 C20 8, 11 11, 1 10 C-8 9, -16 6, -15 1 Z"></path>
-            </svg>
-            <span class="boot-n" id="boot-n">0%</span>
+        <nav class="hud" aria-label="頂部導覽">
+          <div class="hud-left">
+            <a class="hud-brand" href="./" aria-label="Billy.AI.hk 首頁">
+              <img src="/billy-ai-hk-preview/favicon.svg" alt="" width="36" height="36" />
+            </a>
+            <button type="button" class="hud-icon-btn" data-about aria-label="關於 Billy Cheung" title="關於 Billy">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="3.6"></circle>
+                <path d="M4.8 19.6c1.2-3.4 4-5.2 7.2-5.2s6 1.8 7.2 5.2"></path>
+              </svg>
+              <span>關於我</span>
+            </button>
+            <a class="hud-icon-link" href="./resources/" aria-label="免費資源庫" title="免費資源庫">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 3.8h7.2L18 7.6V19a1.2 1.2 0 0 1-1.2 1.2H7A1.2 1.2 0 0 1 5.8 19V5A1.2 1.2 0 0 1 7 3.8z"></path>
+                <path d="M14 3.9V8h4M8.8 12h6.4M8.8 15.6h6.4"></path>
+              </svg>
+              <span>資源庫</span>
+            </a>
           </div>
+          <div class="hud-right">
+            <div class="hud-tabs" role="tablist" aria-label="切換島嶼">
+              <button type="button" class="tab on" data-isl="A" role="tab">AI 指揮官島</button>
+              <button type="button" class="tab" data-isl="B" role="tab">Sparkdemy 企業島</button>
+            </div>
+          </div>
+        </nav>
 
-          <script>
-            (() => {
-              const h = document.documentElement;
-              const n = document.getElementById('boot-n');
-              h.classList.add('boot');
-              if (location.hash === '#sparkdemy') h.classList.add('boot-b');
-              const svg = document.querySelector('.boot-isle[data-isl="' + (h.classList.contains('boot-b') ? 'B' : 'A') + '"]');
-              const line = svg?.querySelector('.boot-line');
-              if (!line) return;
-              const len = line.getTotalLength();
-              line.style.strokeDasharray = String(len);
-              line.style.strokeDashoffset = String(len);
-              const B = (window.__aimBoot = { p: 0, to: 40, t0: performance.now(), done: null });
-              const quit = () => h.classList.remove('boot', 'boot-go', 'boot-b');
-              setTimeout(quit, 8000);
-              const tick = (t) => {
-                if (!h.classList.contains('boot') || h.classList.contains('boot-go')) return;
-                const cap = Math.max(B.to, 40 * (1 - Math.exp(-(t - B.t0) / 900)));
-                B.p = Math.min(cap, B.p + Math.max(1.2, (cap - B.p) * (B.to >= 100 ? 0.35 : 0.16)));
-                if (n) n.textContent = Math.round(B.p) + '%';
-                line.style.strokeDashoffset = String(len * (1 - B.p / 100));
-                if (B.p >= 99.5 && B.done) {
-                  const f = B.done;
-                  B.done = null;
-                  f();
-                  return;
-                }
-                requestAnimationFrame(tick);
-              };
-              requestAnimationFrame(tick);
-            })();
-          </script>
+        <section class="band" id="band" aria-label="Billy.AI.hk 2D 雙島實戰地圖">
+          <header class="stage-head">
+            <div class="stage-brand">
+              <span class="brand-pill">
+                <span class="brand-dot" aria-hidden="true"></span>
+                AI OPERATIONS COMMANDER // HK &amp; GBA
+              </span>
+              <div class="brand-title-row">
+                <span class="brand-title">Billy.AI.hk</span>
+                <span class="brand-role">Billy Cheung 張傳湧｜AI 應用指揮官</span>
+              </div>
+              <p class="brand-sub">研究如何高效運用 AI 去賺錢及達成商業目標 · 點擊地圖節點或下方卡片探索</p>
+            </div>
+            <div class="map-legend" id="map-legend" aria-label="地圖圖例"></div>
+          </header>
+
+          <div class="map-frame">
+            <div id="map2d" class="map2d"></div>
+            <button type="button" class="isle-link" id="isle-switch"></button>
+          </div>
         </section>
 
         <div class="rows" id="rows">

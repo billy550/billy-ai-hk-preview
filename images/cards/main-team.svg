@@ -1,29 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#26262b" stroke-width="1"/>
+    <linearGradient id="bg-mainteamsvg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061A13"/>
+      <stop offset="100%" stop-color="#0D3526"/>
+    </linearGradient>
+    <pattern id="grid-mainteamsvg" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#134432" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="72%" cy="48%" r="52%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    <radialGradient id="glow-mainteamsvg" cx="74%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#199E67" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F5B942" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#061A13" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="rule-mainteamsvg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BE3A8"/>
+      <stop offset="100%" stop-color="#F5B942"/>
+    </linearGradient>
   </defs>
-  <rect width="1200" height="630" fill="#141416"/>
-  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
-  <rect width="1200" height="630" fill="url(#glow)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2e2e33" stroke-width="1.5"/>
-  <text x="82" y="128" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="4">MAIN QUEST // 03</text>
-  <text x="82" y="236" fill="#ededee" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="54" font-weight="900">AI 團隊與第二大腦</text>
-  <text x="82" y="302" fill="#a1a1aa" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="25" font-weight="500">從單兵助理升級至可控制系統</text>
-  <line x1="82" y1="358" x2="220" y2="358" stroke="#5f5f66" stroke-width="2"/>
-  <text x="82" y="528" fill="#75757d" font-family="JetBrains Mono, monospace" font-size="18">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <rect width="1200" height="630" fill="url(#bg-mainteamsvg)"/>
+  <rect width="1200" height="630" fill="url(#grid-mainteamsvg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#glow-mainteamsvg)"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2E7D5B" stroke-opacity="0.65" stroke-width="1.8"/>
+  <g>
+    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(91, 227, 168, 0.14)" stroke="#5BE3A8" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="104" cy="115" r="5" fill="#5BE3A8"/>
+    <text x="120" y="121" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">MAIN QUEST // 03</text>
+  </g>
+  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">AI 團隊與第二大腦</text>
+  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">從單兵助理升級至可控制系統</text>
+  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-mainteamsvg)"/>
+  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
-        <g fill="none">
-          <polygon points="900,130 1040,200 900,270 760,200" fill="#232328" stroke="#ededee" stroke-width="2"/>
-          <polygon points="900,220 1040,290 900,360 760,290" fill="#18181c" stroke="#75757d" stroke-width="1.6"/>
-          <polygon points="900,310 1040,380 900,450 760,380" fill="#141416" stroke="#5f5f66" stroke-width="1.5"/>
-          <line x1="760" y1="200" x2="760" y2="380" stroke="#5f5f66" stroke-width="1.4"/>
-          <line x1="1040" y1="200" x2="1040" y2="380" stroke="#5f5f66" stroke-width="1.4"/>
-          <line x1="900" y1="270" x2="900" y2="450" stroke="#ededee" stroke-width="1.6"/>
-        </g>
+      <g>
+        <circle cx="890" cy="296" r="142" fill="none" stroke="#1E5942" stroke-dasharray="8 8" stroke-width="2"/>
+        <circle cx="890" cy="296" r="88" fill="none" stroke="#5BE3A8" stroke-opacity="0.45" stroke-width="1.8"/>
+        <path d="M890 296 L786 218 M890 296 L1006 232 M890 296 L972 414 M890 296 L782 396" stroke="#5BE3A8" stroke-opacity="0.65" stroke-width="2.2"/>
+        <circle cx="890" cy="296" r="32" fill="#5BE3A8" stroke="#F5FAF7" stroke-width="3"/>
+        <circle cx="786" cy="218" r="18" fill="#0C2E21" stroke="#F5B942" stroke-width="3"/>
+        <circle cx="1006" cy="232" r="18" fill="#0C2E21" stroke="#38BDF8" stroke-width="3"/>
+        <circle cx="972" cy="414" r="18" fill="#0C2E21" stroke="#5BE3A8" stroke-width="3"/>
+        <circle cx="782" cy="396" r="18" fill="#0C2E21" stroke="#A78BFA" stroke-width="3"/>
+      </g>
 </svg>
