@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <linearGradient id="bg-lm02svg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071712"/>
-      <stop offset="100%" stop-color="#0D291F"/>
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
     </linearGradient>
     <pattern id="grid-lm02svg" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#133C2C" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(217, 119, 6, 0.10)" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow-lm02svg" cx="74%" cy="46%" r="54%">
-      <stop offset="0%" stop-color="#F5B942" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#5BE3A8" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#071712" stop-opacity="0"/>
+    <radialGradient id="glow-lm02svg" cx="78%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="rule-lm02svg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F5B942"/>
-      <stop offset="100%" stop-color="#5BE3A8"/>
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg-lm02svg)"/>
-  <rect width="1200" height="630" fill="url(#grid-lm02svg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#grid-lm02svg)"/>
   <rect width="1200" height="630" fill="url(#glow-lm02svg)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2B6E52" stroke-opacity="0.65" stroke-width="1.8"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#FCD34D" stroke-width="2"/>
   <g>
-    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(245, 185, 66, 0.14)" stroke="#F5B942" stroke-opacity="0.7" stroke-width="1.4"/>
-    <circle cx="104" cy="115" r="5" fill="#F5B942"/>
-    <text x="120" y="121" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">LEAD MAGNET // 02</text>
+    <rect x="82" y="94" width="300" height="38" rx="19" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="104" cy="113" r="5" fill="#D97706"/>
+    <text x="120" y="119" fill="#B45309" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" letter-spacing="2.1">LEAD MAGNET // 02</text>
   </g>
-  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">LM-02 避坑手冊</text>
-  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">最小權限 · 先批後做 · 紅線核對</text>
-  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-lm02svg)"/>
-  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <text x="82" y="224" fill="#0F231A" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">LM-02 避坑手冊</text>
+  <text x="82" y="292" fill="#475E53" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="600">最小權限 · 先批後做 · 紅線核對</text>
+  <rect x="82" y="344" width="152" height="5" rx="2.5" fill="url(#rule-lm02svg)"/>
+  <text x="82" y="528" fill="#5E7A6D" font-family="JetBrains Mono, monospace" font-size="17" font-weight="600" letter-spacing="1.3">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
       <g>
-        <path d="M890 120l120 46v98c0 88-54 152-120 184-66-32-120-96-120-184v-98z" fill="#0B241B" stroke="#F5B942" stroke-width="2.5"/>
-        <path d="M890 144l95 36v78c0 70-42 122-95 150-53-28-95-80-95-150v-78z" fill="rgba(245, 185, 66, 0.08)" stroke="#5BE3A8" stroke-opacity="0.5" stroke-width="1.5"/>
-        <path d="M846 254l29 30 62-66" fill="none" stroke="#5BE3A8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="706" y="468" width="368" height="48" rx="24" fill="#0A2118" stroke="#F5B942" stroke-opacity="0.7" stroke-width="1.8"/>
-        <text x="890" y="498" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">GATE: DRAFT -&gt; HUMAN -&gt; SEND</text>
+        <path d="M890 120l120 46v98c0 88-54 152-120 184-66-32-120-96-120-184v-98z" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+        <path d="M890 144l95 36v78c0 70-42 122-95 150-53-28-95-80-95-150v-78z" fill="#FEF3C7" stroke="#059669" stroke-opacity="0.45" stroke-width="1.6"/>
+        <path d="M846 254l29 30 62-66" fill="none" stroke="#059669" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="706" y="468" width="368" height="48" rx="24" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+        <text x="890" y="498" text-anchor="middle" fill="#B45309" font-family="JetBrains Mono, monospace" font-size="15" font-weight="800">GATE: DRAFT -&gt; HUMAN -&gt; SEND</text>
       </g>
 </svg>

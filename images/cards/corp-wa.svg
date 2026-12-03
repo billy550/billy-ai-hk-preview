@@ -1,47 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <linearGradient id="bg-corpwasvg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#061B14"/>
-      <stop offset="100%" stop-color="#0C3626"/>
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
     </linearGradient>
     <pattern id="grid-corpwasvg" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#144B36" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(22, 163, 74, 0.09)" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow-corpwasvg" cx="74%" cy="46%" r="54%">
-      <stop offset="0%" stop-color="#199E67" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#5BE3A8" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#061B14" stop-opacity="0"/>
+    <radialGradient id="glow-corpwasvg" cx="78%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F0FDF4" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="rule-corpwasvg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#25D366"/>
-      <stop offset="100%" stop-color="#5BE3A8"/>
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg-corpwasvg)"/>
-  <rect width="1200" height="630" fill="url(#grid-corpwasvg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#grid-corpwasvg)"/>
   <rect width="1200" height="630" fill="url(#glow-corpwasvg)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#277F58" stroke-opacity="0.65" stroke-width="1.8"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#86EFAC" stroke-width="2"/>
   <g>
-    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(37, 211, 102, 0.15)" stroke="#25D366" stroke-opacity="0.7" stroke-width="1.4"/>
-    <circle cx="104" cy="115" r="5" fill="#25D366"/>
-    <text x="120" y="121" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">SPARKDEMY // AaaS</text>
+    <rect x="82" y="94" width="300" height="38" rx="19" fill="#DCFCE7" stroke="#16A34A" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="104" cy="113" r="5" fill="#16A34A"/>
+    <text x="120" y="119" fill="#15803D" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" letter-spacing="2.1">SPARKDEMY // AaaS</text>
   </g>
-  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">WhatsApp AI 同事</text>
-  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">接通 CRM · 電郵 · 會計與日常審批</text>
-  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-corpwasvg)"/>
-  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <text x="82" y="224" fill="#0F231A" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">WhatsApp AI 同事</text>
+  <text x="82" y="292" fill="#475E53" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="600">接通 CRM · 電郵 · 會計與日常審批</text>
+  <rect x="82" y="344" width="152" height="5" rx="2.5" fill="url(#rule-corpwasvg)"/>
+  <text x="82" y="528" fill="#5E7A6D" font-family="JetBrains Mono, monospace" font-size="17" font-weight="600" letter-spacing="1.3">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
       <g>
-        <rect x="698" y="138" width="186" height="82" rx="16" fill="rgba(37, 211, 102, 0.16)" stroke="#25D366" stroke-width="2.4"/>
-        <text x="791" y="186" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="17" font-weight="800">WHATSAPP</text>
-        <path d="M884 179h52v68h-16" fill="none" stroke="#5BE3A8" stroke-width="2.2"/>
-        <rect x="920" y="140" width="176" height="58" rx="12" fill="#0B291E" stroke="#38BDF8" stroke-width="1.8"/>
-        <text x="1008" y="174" text-anchor="middle" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">CRM / EMAIL</text>
-        <rect x="920" y="218" width="176" height="58" rx="12" fill="#0B291E" stroke="#F5B942" stroke-width="1.8"/>
-        <text x="1008" y="252" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">ACCOUNTING</text>
-        <rect x="920" y="296" width="176" height="58" rx="12" fill="#0B291E" stroke="#A78BFA" stroke-width="1.8"/>
-        <text x="1008" y="330" text-anchor="middle" fill="#DDD6FE" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700">NOTION / M365</text>
-        <rect x="742" y="392" width="354" height="56" rx="28" fill="#199E67" fill-opacity="0.22" stroke="#5BE3A8" stroke-width="2"/>
-        <text x="919" y="426" text-anchor="middle" fill="#F5FAF7" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">APPROVED BY HUMAN</text>
+        <rect x="698" y="138" width="186" height="82" rx="16" fill="#16A34A" stroke="#15803D" stroke-width="2"/>
+        <text x="791" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="17" font-weight="800">WHATSAPP</text>
+        <path d="M884 179h52v68h-16" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+        <rect x="920" y="140" width="176" height="58" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+        <text x="1008" y="174" text-anchor="middle" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">CRM / EMAIL</text>
+        <rect x="920" y="218" width="176" height="58" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+        <text x="1008" y="252" text-anchor="middle" fill="#B45309" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">ACCOUNTING</text>
+        <rect x="920" y="296" width="176" height="58" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+        <text x="1008" y="330" text-anchor="middle" fill="#6D28D9" font-family="JetBrains Mono, monospace" font-size="14" font-weight="800">NOTION / M365</text>
+        <rect x="742" y="392" width="354" height="56" rx="28" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.2"/>
+        <text x="919" y="426" text-anchor="middle" fill="#15803D" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800">APPROVED BY HUMAN</text>
       </g>
 </svg>

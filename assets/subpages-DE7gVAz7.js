@@ -1,4 +1,4 @@
-import{c as $,C as t,w as d,S as r,d as b,e as v,f as g,W as o,b as m,L}from"./dialogs-DY5OmKpO.js";function u(i){const l=L.map((c,s)=>`
+import{c as $,C as t,w as d,S as r,d as b,e as v,f as g,W as o,b as m,L}from"./dialogs-M0mqFmFM.js";function u(i){const l=L.map((c,s)=>`
     <article class="panel-card" id="${c.id}">
       <div class="card-media">
         <img src="${d(`/images/cards/lm-0${s+1}.svg`)}" alt="${c.title}" />

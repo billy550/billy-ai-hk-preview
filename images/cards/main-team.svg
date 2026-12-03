@@ -1,44 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <linearGradient id="bg-mainteamsvg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#061A13"/>
-      <stop offset="100%" stop-color="#0D3526"/>
+      <stop offset="0%" stop-color="#F2FDF8"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
     </linearGradient>
     <pattern id="grid-mainteamsvg" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#134432" stroke-width="1"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(5, 150, 105, 0.09)" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow-mainteamsvg" cx="74%" cy="46%" r="54%">
-      <stop offset="0%" stop-color="#199E67" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#F5B942" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#061A13" stop-opacity="0"/>
+    <radialGradient id="glow-mainteamsvg" cx="78%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F2FDF8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="rule-mainteamsvg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5BE3A8"/>
-      <stop offset="100%" stop-color="#F5B942"/>
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#D97706"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg-mainteamsvg)"/>
-  <rect width="1200" height="630" fill="url(#grid-mainteamsvg)" opacity="0.65"/>
+  <rect width="1200" height="630" fill="url(#grid-mainteamsvg)"/>
   <rect width="1200" height="630" fill="url(#glow-mainteamsvg)"/>
-  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#2E7D5B" stroke-opacity="0.65" stroke-width="1.8"/>
+  <rect x="28" y="28" width="1144" height="574" rx="22" fill="none" stroke="#6EE7B7" stroke-width="2"/>
   <g>
-    <rect x="82" y="96" width="290" height="38" rx="19" fill="rgba(91, 227, 168, 0.14)" stroke="#5BE3A8" stroke-opacity="0.7" stroke-width="1.4"/>
-    <circle cx="104" cy="115" r="5" fill="#5BE3A8"/>
-    <text x="120" y="121" fill="#7BF0BC" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" letter-spacing="2.2">MAIN QUEST // 03</text>
+    <rect x="82" y="94" width="300" height="38" rx="19" fill="#DCFCE7" stroke="#059669" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="104" cy="113" r="5" fill="#059669"/>
+    <text x="120" y="119" fill="#047857" font-family="JetBrains Mono, monospace" font-size="16" font-weight="800" letter-spacing="2.1">MAIN QUEST // 03</text>
   </g>
-  <text x="82" y="226" fill="#F5FAF7" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">AI 團隊與第二大腦</text>
-  <text x="82" y="294" fill="#CBE5D8" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="500">從單兵助理升級至可控制系統</text>
-  <rect x="82" y="346" width="148" height="4" rx="2" fill="url(#rule-mainteamsvg)"/>
-  <text x="82" y="528" fill="#79AD95" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="1.4">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
+  <text x="82" y="224" fill="#0F231A" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="52" font-weight="900">AI 團隊與第二大腦</text>
+  <text x="82" y="292" fill="#475E53" font-family="Noto Sans TC, PingFang TC, sans-serif" font-size="24" font-weight="600">從單兵助理升級至可控制系統</text>
+  <rect x="82" y="344" width="152" height="5" rx="2.5" fill="url(#rule-mainteamsvg)"/>
+  <text x="82" y="528" fill="#5E7A6D" font-family="JetBrains Mono, monospace" font-size="17" font-weight="600" letter-spacing="1.3">BILLY.AI.HK // AI OPERATIONS COMMANDER</text>
   
       <g>
-        <circle cx="890" cy="296" r="142" fill="none" stroke="#1E5942" stroke-dasharray="8 8" stroke-width="2"/>
-        <circle cx="890" cy="296" r="88" fill="none" stroke="#5BE3A8" stroke-opacity="0.45" stroke-width="1.8"/>
-        <path d="M890 296 L786 218 M890 296 L1006 232 M890 296 L972 414 M890 296 L782 396" stroke="#5BE3A8" stroke-opacity="0.65" stroke-width="2.2"/>
-        <circle cx="890" cy="296" r="32" fill="#5BE3A8" stroke="#F5FAF7" stroke-width="3"/>
-        <circle cx="786" cy="218" r="18" fill="#0C2E21" stroke="#F5B942" stroke-width="3"/>
-        <circle cx="1006" cy="232" r="18" fill="#0C2E21" stroke="#38BDF8" stroke-width="3"/>
-        <circle cx="972" cy="414" r="18" fill="#0C2E21" stroke="#5BE3A8" stroke-width="3"/>
-        <circle cx="782" cy="396" r="18" fill="#0C2E21" stroke="#A78BFA" stroke-width="3"/>
+        <circle cx="890" cy="296" r="142" fill="#FFFFFF" fill-opacity="0.55" stroke="#059669" stroke-opacity="0.4" stroke-dasharray="8 8" stroke-width="2"/>
+        <circle cx="890" cy="296" r="88" fill="none" stroke="#059669" stroke-opacity="0.5" stroke-width="2"/>
+        <path d="M890 296 L786 218 M890 296 L1006 232 M890 296 L972 414 M890 296 L782 396" stroke="#059669" stroke-opacity="0.7" stroke-width="2.5"/>
+        <circle cx="890" cy="296" r="34" fill="#059669" stroke="#FFFFFF" stroke-width="4"/>
+        <circle cx="786" cy="218" r="19" fill="#FEF3C7" stroke="#D97706" stroke-width="3.5"/>
+        <circle cx="1006" cy="232" r="19" fill="#E0F2FE" stroke="#0284C7" stroke-width="3.5"/>
+        <circle cx="972" cy="414" r="19" fill="#DCFCE7" stroke="#059669" stroke-width="3.5"/>
+        <circle cx="782" cy="396" r="19" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3.5"/>
       </g>
 </svg>
